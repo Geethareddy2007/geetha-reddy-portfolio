@@ -1,0 +1,133 @@
+export interface CertificateItem {
+  id: number;
+  title: string;
+  organization: string;
+  track: string;
+  imagePath: string;
+  width: number;
+  height: number;
+  accentColor: string;
+}
+
+export const CERTIFICATES: CertificateItem[] = [
+  {
+    id: 1,
+    title: 'Internet of Things',
+    organization: 'NPTEL',
+    track: 'Internet of Things',
+    imagePath: '/assets/aistudio/01-nptel-iot_399fdf1c.jpeg',
+    width: 800,
+    height: 575,
+    accentColor: '#D77DAA',
+  },
+  {
+    id: 2,
+    title: 'School of Code – AI Tools',
+    organization: 'Sync AI Labs',
+    track: 'Artificial Intelligence',
+    imagePath: '/assets/aistudio/02-soc-ai-tools_f48f6257.jpeg',
+    width: 800,
+    height: 565,
+    accentColor: '#C06C99',
+  },
+  {
+    id: 3,
+    title: 'Ideathon – AI/ML',
+    organization: 'RDIO AI',
+    track: 'AI / Machine Learning',
+    imagePath: '/assets/aistudio/03-ideathon-aiml_5cc1729c.jpeg',
+    width: 878,
+    height: 1280,
+    accentColor: '#D77DAA',
+  },
+  {
+    id: 4,
+    title: 'Quantum Algorithms Phase 2',
+    organization: 'WISER',
+    track: 'Quantum Computing',
+    imagePath: '/assets/aistudio/04-wiser-quantum-phase-2_a7f22f28.jpeg',
+    width: 800,
+    height: 628,
+    accentColor: '#B86B94',
+  },
+  {
+    id: 5,
+    title: 'School of Code – MERN Stack',
+    organization: 'TFI',
+    track: 'Full-Stack Web',
+    imagePath: '/assets/aistudio/05-soc-mern-stack_10c65837.jpeg',
+    width: 480,
+    height: 342,
+    accentColor: '#D77DAA',
+  },
+  {
+    id: 6,
+    title: 'Google Analytics',
+    organization: 'Google',
+    track: 'Analytics & Insights',
+    imagePath: '/assets/aistudio/06-google-analytics_971fe9d2.jpeg',
+    width: 480,
+    height: 365,
+    accentColor: '#C06C99',
+  },
+  {
+    id: 7,
+    title: 'Quantum Algorithms Phase 1',
+    organization: 'WISER',
+    track: 'Quantum Computing',
+    imagePath: '/assets/aistudio/07-wiser-quantum-phase-1_7ae2ef11.jpeg',
+    width: 480,
+    height: 358,
+    accentColor: '#B86B94',
+  },
+  {
+    id: 8,
+    title: 'TechSprint2K26',
+    organization: 'Google',
+    track: 'Hackathon',
+    imagePath: '/assets/aistudio/08-techsprint-2k26_5bff9ea5.jpeg',
+    width: 491,
+    height: 347,
+    accentColor: '#D77DAA',
+  },
+  {
+    id: 9,
+    title: 'E-Nexus',
+    organization: 'College',
+    track: 'College Hackathon',
+    imagePath: '/assets/aistudio/09-e-nexus-hackathon_4e4bc247.jpeg',
+    width: 480,
+    height: 339,
+    accentColor: '#C06C99',
+  },
+  {
+    id: 10,
+    title: 'School of Code – Full Stack',
+    organization: 'TFI',
+    track: 'Full-Stack Engineering',
+    imagePath: '/assets/aistudio/10-soc-full-stack_b6f5cbe8.jpeg',
+    width: 480,
+    height: 339,
+    accentColor: '#D77DAA',
+  },
+  {
+    id: 11,
+    title: 'IoT Hackathon',
+    organization: 'Makeskilled',
+    track: 'IoT Hardware & Prototyping',
+    imagePath: '/assets/aistudio/11-iot-hackathon-makeskilled_d9e91de5.jpeg',
+    width: 480,
+    height: 361,
+    accentColor: '#B86B94',
+  },
+  {
+    id: 12,
+    title: 'School of Code – IoT',
+    organization: 'Makeskilled',
+    track: 'Internet of Things',
+    imagePath: '/assets/aistudio/12-soc-iot-makeskilled_83a92deb.jpeg',
+    width: 499,
+    height: 352,
+    accentColor: '#D77DAA',
+  },
+];

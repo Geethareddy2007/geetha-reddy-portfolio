@@ -1,0 +1,87 @@
+{
+  "entities": {
+    "GuestbookEntry": {
+      "title": "GuestbookEntry",
+      "description": "A visitor signature, personal note, optional bounded doodle bitmap, and sticker submitted directly to Gigi's Guestbook.",
+      "type": "object",
+      "properties": {
+        "authorName": {
+          "type": "string",
+          "description": "Visitor display name or nickname shown on the diary entry.",
+          "minLength": 1,
+          "maxLength": 50
+        },
+        "message": {
+          "type": "string",
+          "description": "Visitor note written in Gigi's diary.",
+          "minLength": 3,
+          "maxLength": 500
+        },
+        "doodleDataUrl": {
+          "type": "string",
+          "description": "Optional compact PNG/WebP data URL exported from the visitor doodle canvas, or empty string when omitted.",
+          "maxLength": 85000,
+          "pattern": "^(|data:image/(png|webp|jpeg);base64,[A-Za-z0-9+/=]+)$"
+        },
+        "sticker": {
+          "type": "string",
+          "description": "Decorative scrapbook stamp chosen by the visitor.",
+          "enum": ["none", "heart", "star", "sparkle", "flower", "ribbon"],
+          "maxLength": 16
+        },
+        "status": {
+          "type": "string",
+          "description": "Entry visibility state. New notes are created directly as approved for immediate display.",
+          "enum": ["pending", "approved", "rejected"],
+          "maxLength": 16
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp recorded at creation."
+        },
+        "moderatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Optional legacy server timestamp from prior moderation actions."
+        }
+      },
+      "required": ["authorName", "message", "doodleDataUrl", "sticker", "status", "createdAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized portfolio administrator record enabling Gigi's Guestbook note deletion.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified administrator email address.",
+          "maxLength": 120
+        },
+        "role": {
+          "type": "string",
+          "description": "Fixed administrator role label.",
+          "enum": ["admin"],
+          "maxLength": 16
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the admin record was created."
+        }
+      },
+      "required": ["email", "role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/guestbook_entries/{entryId}": {
+      "schema": { "$ref": "#/entities/GuestbookEntry" },
+      "description": "Publicly submittable guestbook entries displayed immediately without pre-authorization; only the verified owner/admin can delete entries."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Private admin access control registry readable only by the matching user or bootstrapped admin."
+    }
+  }
+}

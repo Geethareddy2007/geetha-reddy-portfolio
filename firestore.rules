@@ -1,0 +1,109 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedEmail() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerifiedEmail() && request.auth.token.email == 'k.geethareddy13@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin()
+        || (isVerifiedEmail() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+
+    function isValidSticker(sticker) {
+      return sticker is string
+        && sticker.size() >= 4
+        && sticker.size() <= 16
+        && sticker in ['none', 'heart', 'star', 'sparkle', 'flower', 'ribbon'];
+    }
+
+    function isValidDoodleDataUrl(val) {
+      return val is string
+        && val.size() <= 85000
+        && (val == '' || val.matches('^data:image/(png|webp|jpeg);base64,[A-Za-z0-9+/=]+$'));
+    }
+
+    function isValidGuestbookEntry(data) {
+      return data.keys().hasAll(['authorName', 'message', 'doodleDataUrl', 'sticker', 'status', 'createdAt'])
+        && data.keys().hasOnly(['authorName', 'message', 'doodleDataUrl', 'sticker', 'status', 'createdAt', 'moderatedAt'])
+        && data.authorName is string
+        && data.authorName.size() >= 1
+        && data.authorName.size() <= 50
+        && data.message is string
+        && data.message.size() >= 3
+        && data.message.size() <= 500
+        && isValidDoodleDataUrl(data.doodleDataUrl)
+        && isValidSticker(data.sticker)
+        && data.status is string
+        && data.status.size() >= 7
+        && data.status.size() <= 16
+        && data.status in ['pending', 'approved', 'rejected']
+        && data.createdAt is timestamp;
+    }
+
+    function isValidAdminUser(data) {
+      return data.keys().hasAll(['email', 'role', 'createdAt'])
+        && data.keys().hasOnly(['email', 'role', 'createdAt'])
+        && data.email is string
+        && data.email.size() >= 3
+        && data.email.size() <= 120
+        && data.role is string
+        && data.role == 'admin'
+        && data.createdAt is timestamp
+        && data.createdAt == request.time;
+    }
+
+    match /guestbook_entries/{entryId} {
+      // Public visitors can read/list visible diary entries directly without waiting for approval; verified admin sees all.
+      allow get: if isValidId(entryId) && (existing().status in ['approved', 'pending'] || isAdmin());
+      allow list: if existing().status in ['approved', 'pending'] || isAdmin();
+
+      // Visitors can submit new entries directly as approved, without moderatedAt, with server timestamp.
+      allow create: if isValidId(entryId)
+        && isValidGuestbookEntry(incoming())
+        && incoming().keys().hasOnly(['authorName', 'message', 'doodleDataUrl', 'sticker', 'status', 'createdAt'])
+        && incoming().status == 'approved'
+        && incoming().createdAt == request.time;
+
+      // Entries are immutable once posted; owner deletes unwanted notes instead of moderating edits.
+      allow update: if false;
+
+      // Only verified admin/owner can delete any note.
+      allow delete: if isValidId(entryId) && isAdmin();
+    }
+
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && isVerifiedEmail() && (request.auth.uid == adminId || isBootstrappedAdmin());
+      allow list: if isBootstrappedAdmin();
+      allow create: if isValidId(adminId) && isBootstrappedAdmin() && isValidAdminUser(incoming());
+      allow update: if false;
+      allow delete: if isValidId(adminId) && isBootstrappedAdmin();
+    }
+  }
+}

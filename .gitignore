@@ -1,0 +1,84 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+server.js
+
+# Test / coverage / browser automation artifacts
+coverage/
+.playwright-cli/
+.aistudio/
+
+# Environment variables & local secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Deployment & tooling caches
+.vercel/
+.cache/
+.vite/
+
+# Logs & temp files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Unreferenced AI Studio working artifacts & legacy reference files (~9.0 MB)
+# The 17 actively referenced files in public/assets/aistudio/ remain tracked.
+public/assets/aistudio/.gitignore_422a8584
+public/assets/aistudio/.npmrc_57739718
+public/assets/aistudio/Alerts_1504746e.tsx
+public/assets/aistudio/DisplayLottie_531ce77a.tsx
+public/assets/aistudio/EducationCard_da27bf24.tsx
+public/assets/aistudio/Education_db69c7b7.tsx
+public/assets/aistudio/ExperienceCard_15568f0a.tsx
+public/assets/aistudio/GithubProfileCard_27a92045.tsx
+public/assets/aistudio/Greetings_b89a1cc5.tsx
+public/assets/aistudio/Navigation_0f66f06d.tsx
+public/assets/aistudio/Proficiency_beac71e6.tsx
+public/assets/aistudio/ProjectsCard_ee6506a2.tsx
+public/assets/aistudio/Projects_a1739774.tsx
+public/assets/aistudio/SEO_1a1dfeb9.tsx
+public/assets/aistudio/Skills_898130b0.tsx
+public/assets/aistudio/SocialLinks_779e2c97.tsx
+public/assets/aistudio/WhatsApp_Image_2026-12-06_at_2.38.52_PM_af553bfc.jpeg
+public/assets/aistudio/WhatsApp_Image_2026-12-06_at_3.40.14_PM_5a0f1f1c.jpeg
+public/assets/aistudio/WhatsApp_Image_2026-12-06_at_3.43.08_PM_6e226e90.jpeg
+public/assets/aistudio/WhatsApp_Image_2026-12-06_at_7.35.24_PM_8a05311c.jpeg
+public/assets/aistudio/_app_acbc4617.tsx
+public/assets/aistudio/argon-design-system-react_4160ed9f.css
+public/assets/aistudio/build_1f63626e.json
+public/assets/aistudio/cloudinfra_f1e78943.json
+public/assets/aistudio/coding_fb524861.json
+public/assets/aistudio/ethereum_a3dd8f83.json
+public/assets/aistudio/favicon_e82fbd6b.png
+public/assets/aistudio/geetha-reddy_20260127_1847_9f15801c.pdf
+public/assets/aistudio/higuys_7c66b90b.json
+public/assets/aistudio/image_0ebf694a.png
+public/assets/aistudio/image_8674280b.png
+public/assets/aistudio/image_92002289.png
+public/assets/aistudio/image_bd9e2d16.png
+public/assets/aistudio/image_c42bfd3f.png
+public/assets/aistudio/image_c9d80a45.png
+public/assets/aistudio/image_f533a888.png
+public/assets/aistudio/index_670335a6.tsx
+public/assets/aistudio/manifest_5e9cd3d2.json
+public/assets/aistudio/next.config_a396d13d.js
+public/assets/aistudio/package-lock_45e42091.json
+public/assets/aistudio/package_3d319195.json
+public/assets/aistudio/passport_photo_1-49kb_9ca5ecd8.jpeg
+public/assets/aistudio/robots_9f0739e3.txt
+public/assets/aistudio/styles_539d49ee.css
+public/assets/aistudio/tsconfig_60546580.json

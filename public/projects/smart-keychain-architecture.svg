@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="keychain-title keychain-desc">
+  <title id="keychain-title">Smart Keychain Architecture Diagram</title>
+  <desc id="keychain-desc">Personal connected everyday carry architecture showing core keychain hardware in progress and planned future integration with Desk Mate.</desc>
+  <defs>
+    <pattern id="dotGridK" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#F3DDE0"/>
+    </pattern>
+    <filter id="cardShadowK" x="-6%" y="-6%" width="112%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#49372D" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowSolid" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#49372D"/>
+    </marker>
+    <marker id="arrowDashed" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#B76E79"/>
+    </marker>
+  </defs>
+
+  <!-- Warm cream background + pale blush dot grid -->
+  <rect width="1280" height="720" fill="#FFFDF9"/>
+  <rect width="1280" height="720" fill="url(#dotGridK)"/>
+
+  <!-- Header -->
+  <text x="640" y="88" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" fill="#344E41" letter-spacing="-0.5">Smart Keychain</text>
+  <text x="640" y="124" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" font-weight="500" fill="#49372D">Connected Everyday Carry &amp; Desk Mate Concept (In Progress)</text>
+
+  <!-- Left Enclosure: SMART KEYCHAIN NODE (In Progress) -->
+  <rect x="64" y="182" width="676" height="398" rx="22" fill="#F3DDE0" fill-opacity="0.46" stroke="#B76E79" stroke-width="1.8"/>
+  <text x="402" y="216" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#49372D" letter-spacing="1.4">SMART KEYCHAIN NODE · IMPLEMENTATION IN PROGRESS</text>
+
+  <!-- Power Stage -->
+  <g filter="url(#cardShadowK)">
+    <rect x="98" y="246" width="214" height="122" rx="14" fill="#FFFFFF" stroke="#49372D" stroke-width="2"/>
+    <rect x="181" y="264" width="44" height="24" rx="5" fill="#D4E8D0" stroke="#344E41" stroke-width="1.8"/>
+    <rect x="225" y="271" width="5" height="10" rx="1.5" fill="#344E41"/>
+    <line x1="191" y1="276" x2="213" y2="276" stroke="#344E41" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="205" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#49372D">Low-Power Stage</text>
+    <text x="205" y="340" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#795548">Compact Battery Design</text>
+  </g>
+
+  <!-- Alert Trigger / Input -->
+  <g filter="url(#cardShadowK)">
+    <rect x="98" y="408" width="214" height="122" rx="14" fill="#FFFFFF" stroke="#49372D" stroke-width="2"/>
+    <circle cx="205" cy="438" r="14" fill="#F3DDE0" stroke="#B76E79" stroke-width="2"/>
+    <circle cx="205" cy="438" r="5" fill="#B76E79"/>
+    <text x="205" y="482" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#49372D">Proximity &amp; Alert</text>
+    <text x="205" y="506" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#795548">Button / Status Trigger</text>
+  </g>
+
+  <!-- Central Embedded Controller -->
+  <g filter="url(#cardShadowK)">
+    <rect x="386" y="294" width="292" height="176" rx="16" fill="#344E41" stroke="#344E41" stroke-width="2.4"/>
+    <rect x="498" y="318" width="68" height="44" rx="8" fill="#A3B18A" stroke="#D4E8D0" stroke-width="1.6"/>
+    <text x="532" y="345" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="700" fill="#344E41">MCU</text>
+    <text x="532" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Embedded Controller</text>
+    <text x="532" y="422" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#D4E8D0">Embedded C Firmware</text>
+    <rect x="444" y="436" width="176" height="22" rx="11" fill="#D4E8D0" fill-opacity="0.2"/>
+    <text x="532" y="451" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#D4E8D0" letter-spacing="0.8">ITERATING HARDWARE</text>
+  </g>
+
+  <!-- Solid internal connectors -->
+  <path d="M 312 307 H 348 V 350 H 380" fill="none" stroke="#49372D" stroke-width="2.4" marker-end="url(#arrowSolid)"/>
+  <path d="M 312 469 H 348 V 414 H 380" fill="none" stroke="#49372D" stroke-width="2.4" marker-end="url(#arrowSolid)"/>
+
+  <!-- Right Enclosure: PLANNED FUTURE INTEGRATION -->
+  <rect x="854" y="182" width="362" height="398" rx="22" fill="#D4E8D0" fill-opacity="0.32" stroke="#B76E79" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="945" y="168" width="180" height="26" rx="13" fill="#FFFFFF" stroke="#B76E79" stroke-width="1.6"/>
+  <text x="1035" y="185" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#B76E79" letter-spacing="1.2">PLANNED INTEGRATION</text>
+
+  <!-- Future Desk Mate Link Card -->
+  <g filter="url(#cardShadowK)">
+    <rect x="892" y="246" width="286" height="122" rx="14" fill="#FFFFFF" stroke="#B76E79" stroke-width="2" stroke-dasharray="7 5"/>
+    <rect x="1013" y="264" width="44" height="28" rx="7" fill="#D4E8D0" stroke="#344E41" stroke-width="1.6"/>
+    <circle cx="1026" cy="278" r="3" fill="#344E41"/>
+    <circle cx="1044" cy="278" r="3" fill="#344E41"/>
+    <text x="1035" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#49372D">Desk Mate Companion</text>
+    <text x="1035" y="340" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#795548">Paired Status &amp; Greeting</text>
+  </g>
+
+  <!-- Future Alert Output Card -->
+  <g filter="url(#cardShadowK)">
+    <rect x="892" y="408" width="286" height="122" rx="14" fill="#FFFFFF" stroke="#B76E79" stroke-width="2" stroke-dasharray="7 5"/>
+    <path d="M 1035 424 C 1025 424 1020 432 1020 441 V 448 L 1015 453 H 1055 L 1050 448 V 441 C 1050 432 1045 424 1035 424 Z" fill="#F3DDE0" stroke="#B76E79" stroke-width="1.8"/>
+    <text x="1035" y="482" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#49372D">Nearby Alert Signal</text>
+    <text x="1035" y="506" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#795548">Find-My-Keys Concept</text>
+  </g>
+
+  <!-- Dashed planned wireless link from Keychain MCU -> Future Integration -->
+  <path d="M 678 382 H 798 V 307 H 886" fill="none" stroke="#B76E79" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrowDashed)"/>
+  <path d="M 798 382 V 469 H 886" fill="none" stroke="#B76E79" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#arrowDashed)"/>
+  <rect x="742" y="366" width="110" height="30" rx="15" fill="#FFFDF9" stroke="#B76E79" stroke-width="1.5"/>
+  <text x="797" y="385" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#B76E79">Planned Link</text>
+
+  <!-- Legend -->
+  <g transform="translate(80, 646)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" fill="#49372D">
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#49372D" stroke-width="2.4"/>
+    <text x="46" y="5">Core Keychain Hardware (In Progress)</text>
+    <line x1="340" y1="0" x2="376" y2="0" stroke="#B76E79" stroke-width="2.4" stroke-dasharray="7 5"/>
+    <text x="386" y="5">Planned Future Desk Mate Integration</text>
+  </g>
+</svg>

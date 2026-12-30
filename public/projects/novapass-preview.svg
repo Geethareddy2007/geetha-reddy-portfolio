@@ -1,0 +1,21 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600' width='800' height='600'>
+  <defs>
+    <linearGradient id='pbg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#FFFDF9'/>
+      <stop offset='50%' stop-color='#FFD1DC' stop-opacity='0.45'/>
+      <stop offset='100%' stop-color='#D4F5E9' stop-opacity='0.65'/>
+    </linearGradient>
+  </defs>
+  <rect width='800' height='600' rx='24' fill='url(#pbg)'/>
+  <rect x='28' y='28' width='744' height='544' rx='18' fill='#FFFFFF' fill-opacity='0.82' stroke='#F3A4B5' stroke-width='2.5'/>
+  <rect x='64' y='74' width='220' height='34' rx='17' fill='#D4F5E9'/>
+  <text x='174' y='96' text-anchor='middle' font-family='system-ui, -apple-system, sans-serif' font-size='13' font-weight='700' fill='#064E3B'>IOT &amp; WEARABLE HARDWARE</text>
+  <text x='64' y='178' font-family='system-ui, -apple-system, sans-serif' font-size='44' font-weight='800' fill='#212529'>NovaPass</text>
+  <text x='64' y='224' font-family='system-ui, -apple-system, sans-serif' font-size='22' font-weight='600' fill='#B76E79'>Academic Smart Band</text>
+  <rect x='64' y='268' width='672' height='124' rx='14' fill='#FFF8FA' stroke='#FFE4EC' stroke-width='2'/>
+  <text x='92' y='314' font-family='system-ui, -apple-system, sans-serif' font-size='16' font-weight='700' fill='#296A3F'>MILESTONE</text>
+  <text x='92' y='348' font-family='system-ui, -apple-system, sans-serif' font-size='20' font-weight='600' fill='#32325D'>Patents secured</text>
+  <text x='64' y='448' font-family='system-ui, -apple-system, sans-serif' font-size='15' font-weight='700' fill='#525F7F'>STACK: Embedded IoT · Wearable Hardware Design · Wireless Identification</text>
+  <rect x='64' y='486' width='240' height='40' rx='10' fill='#064E3B'/>
+  <text x='184' y='511' text-anchor='middle' font-family='system-ui, -apple-system, sans-serif' font-size='14' font-weight='700' fill='#FFFFFF'>K. GEETHA REDDY · GIGI</text>
+</svg>

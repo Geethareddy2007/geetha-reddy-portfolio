@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --gigi-blush: #E8BFC5;
+    --gigi-dusty-rose: #B76E79;
+    --gigi-soft-pink: #F3DDE0;
+    --gigi-cocoa: #795548;
+    --gigi-espresso: #49372D;
+    --gigi-taupe: #A68A78;
+    --gigi-sage: #A3B18A;
+    --gigi-forest: #344E41;
+    --gigi-mint: #D4E8D0;
+    --gigi-cream: #F7EFE5;
+    --gigi-ivory: #FFFDF9;
+    --gigi-beige: #E8DED2;
+    --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-serif: "Cormorant Garamond", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--gigi-espresso);
+    background-color: var(--gigi-cream);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@font-face {
+  font-family: "Augestina";
+  src: url("/fonts/Agustina.otf") format("opentype");
+  font-display: swap;
+}
+
+.font-display {
+  font-family: var(--font-sans);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-agustina {
+  font-family: "Augestina", "Cormorant Garamond", cursive, serif;
+}
+
+.font-open-sans {
+  font-family: "Open Sans", var(--font-sans);
+}
+
+.font-handwriting {
+  font-family: "Caveat", "Cormorant Garamond", cursive, sans-serif;
+}
+
+.diary-ruled-paper {
+  background-color: #fffdf9;
+  background-image:
+    radial-gradient(rgba(183, 110, 121, 0.05) 1px, transparent 0),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 29px,
+      rgba(232, 191, 197, 0.34) 30px
+    );
+  background-size: 16px 16px, 100% 30px;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Argon shadow hover lift matching original portfolio cards */
+.argon-card {
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  box-shadow: 0 15px 35px rgba(50, 50, 93, 0.08), 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.argon-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 45px rgba(50, 50, 93, 0.14), 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff5f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f3a4b5;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d77daa;
+}

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="redflag-title redflag-desc">
+  <title id="redflag-title">RedFlag AI Architecture Diagram</title>
+  <desc id="redflag-desc">Spam and scam detection pipeline from Input Text through Preprocessing, NLTK Processing, Feature Extraction, ML Classifiers, Prediction, and FastAPI Response.</desc>
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#F3DDE0"/>
+    </pattern>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#49372D" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowHead" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#49372D"/>
+    </marker>
+  </defs>
+
+  <!-- Warm cream background + pale blush dot grid -->
+  <rect width="1280" height="720" fill="#FFFDF9"/>
+  <rect width="1280" height="720" fill="url(#dotGrid)"/>
+
+  <!-- Header -->
+  <text x="640" y="88" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" fill="#344E41" letter-spacing="-0.5">RedFlag AI</text>
+  <text x="640" y="124" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="21" font-weight="500" fill="#49372D">Spam &amp; Scam Detection Pipeline</text>
+
+  <!-- Subtle band backing: NLP Preprocessing -->
+  <rect x="330" y="182" width="880" height="176" rx="18" fill="#F3DDE0" fill-opacity="0.52"/>
+  <text x="770" y="206" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#B76E79" letter-spacing="1.4">NLP PROCESSING &amp; FEATURE STAGE</text>
+
+  <!-- Subtle band backing: Modeling & API -->
+  <rect x="206" y="424" width="868" height="176" rx="18" fill="#D4E8D0" fill-opacity="0.55"/>
+  <text x="640" y="448" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#344E41" letter-spacing="1.4">CLASSIFICATION &amp; RESPONSE STAGE</text>
+
+  <!-- ROW 1: Input Text -> Preprocessing -> NLTK Processing -> Feature Extraction -->
+  <!-- Card 1: Input Text -->
+  <g filter="url(#cardShadow)">
+    <rect x="70" y="220" width="220" height="118" rx="14" fill="#FFFFFF" stroke="#49372D" stroke-width="2"/>
+    <rect x="158" y="236" width="44" height="32" rx="7" fill="#F3DDE0" stroke="#B76E79" stroke-width="1.5"/>
+    <line x1="168" y1="247" x2="192" y2="247" stroke="#49372D" stroke-width="2" stroke-linecap="round"/>
+    <line x1="168" y1="255" x2="184" y2="255" stroke="#49372D" stroke-width="2" stroke-linecap="round"/>
+    <text x="180" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#49372D">Input Text</text>
+    <text x="180" y="317" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#795548">Suspicious Message</text>
+  </g>
+
+  <!-- Card 2: Preprocessing -->
+  <g filter="url(#cardShadow)">
+    <rect x="358" y="220" width="236" height="118" rx="14" fill="#FFFFFF" stroke="#49372D" stroke-width="2"/>
+    <g stroke="#49372D" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M 454 244 H 498 M 454 254 H 490 M 454 264 H 482"/>
+      <circle cx="497" cy="262" r="4" fill="#B76E79" stroke="none"/>
+    </g>
+    <text x="476" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#49372D">Preprocessing</text>
+    <text x="476" y="317" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#795548">Clean &amp; Normalize</text>
+  </g>
+
+  <!-- Card 3: NLTK Processing -->
+  <g filter="url(#cardShadow)">
+    <rect x="654" y="220" width="236" height="118" rx="14" fill="#FFFFFF" stroke="#49372D" stroke-width="2"/>
+    <rect x="748" y="238" width="20" height="26" rx="4" fill="#F3DDE0" stroke="#49372D" stroke-width="1.6"/>
+    <rect x="774" y="238" width="22" height="11" rx="3" fill="#A3B18A" stroke="#344E41" stroke-width="1.4"/>
+    <rect x="774" y="253" width="22" height="11" rx="3" fill="#D4E8D0" stroke="#344E41" stroke-width="1.4"/>
+    <text x="772" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#49372D">NLTK Processing</text>
+    <text x="772" y="317" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#795548">Tokenize &amp; Filter</text>
+  </g>
+
+  <!-- Card 4: Feature Extraction -->
+  <g filter="url(#cardShadow)">
+    <rect x="950" y="220" width="236" height="118" rx="14" fill="#FFFFFF" stroke="#49372D" stroke-width="2"/>
+    <g stroke="#49372D" stroke-width="2" fill="none" stroke-linecap="round">
+      <line x1="1048" y1="264" x2="1086" y2="238"/>
+      <line x1="1048" y1="238" x2="1086" y2="264"/>
+      <circle cx="1048" cy="264" r="3.5" fill="#B76E79" stroke="none"/>
+      <circle cx="1086" cy="238" r="3.5" fill="#344E41" stroke="none"/>
+      <circle cx="1048" cy="238" r="3.5" fill="#A3B18A" stroke="none"/>
+      <circle cx="1086" cy="264" r="3.5" fill="#49372D" stroke="none"/>
+    </g>
+    <text x="1068" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#49372D">Feature Extraction</text>
+    <text x="1068" y="317" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#795548">Text Vectors</text>
+  </g>
+
+  <!-- Row 1 Arrows (strictly left -> right) -->
+  <line x1="290" y1="279" x2="352" y2="279" stroke="#49372D" stroke-width="2.4" marker-end="url(#arrowHead)"/>
+  <line x1="594" y1="279" x2="648" y2="279" stroke="#49372D" stroke-width="2.4" marker-end="url(#arrowHead)"/>
+  <line x1="890" y1="279" x2="944" y2="279" stroke="#49372D" stroke-width="2.4" marker-end="url(#arrowHead)"/>
+
+  <!-- Smooth orthogonal connector: Feature Extraction (Row 1 right) -> ML Classifiers (Row 2 left) -->
+  <path d="M 1068 338 L 1068 390 Q 1068 398 1060 398 L 352 398 Q 344 398 344 406 L 344 456"
+        fill="none" stroke="#49372D" stroke-width="2.4" marker-end="url(#arrowHead)"/>
+  <rect x="615" y="384" width="152" height="24" rx="12" fill="#FFFDF9" stroke="#E8BFC5" stroke-width="1.4"/>
+  <text x="691" y="400" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#795548">Feature Vectors</text>
+
+  <!-- ROW 2: ML Classifiers -> Prediction -> FastAPI Response (strictly left -> right) -->
+  <!-- Card 5: ML Classifiers -->
+  <g filter="url(#cardShadow)">
+    <rect x="226" y="462" width="236" height="118" rx="14" fill="#FFFFFF" stroke="#344E41" stroke-width="2.2"/>
+    <g stroke="#344E41" stroke-width="1.9" fill="none">
+      <circle cx="326" cy="488" r="5" fill="#D4E8D0"/>
+      <circle cx="362" cy="488" r="5" fill="#D4E8D0"/>
+      <circle cx="344" cy="508" r="6" fill="#A3B18A"/>
+      <line x1="330" y1="491" x2="340" y2="504"/>
+      <line x1="358" y1="491" x2="348" y2="504"/>
+    </g>
+    <text x="344" y="536" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#344E41">ML Classifiers</text>
+    <text x="344" y="559" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#795548">Trained Models</text>
+  </g>
+
+  <!-- Card 6: Prediction -->
+  <g filter="url(#cardShadow)">
+    <rect x="522" y="462" width="236" height="118" rx="14" fill="#F3DDE0" stroke="#B76E79" stroke-width="2.2"/>
+    <rect x="620" y="479" width="40" height="30" rx="7" fill="#B76E79"/>
+    <polyline points="628,500 636,492 643,496 652,486" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="640" y="536" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#49372D">Prediction</text>
+    <text x="640" y="559" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#49372D">Spam / Scam Risk</text>
+  </g>
+
+  <!-- Card 7: FastAPI Response -->
+  <g filter="url(#cardShadow)">
+    <rect x="818" y="462" width="236" height="118" rx="14" fill="#344E41" stroke="#344E41" stroke-width="2.2"/>
+    <rect x="916" y="479" width="40" height="29" rx="6" fill="#D4E8D0"/>
+    <path d="M 926 490 L 933 494 L 926 498 M 937 498 H 946" fill="none" stroke="#344E41" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="936" y="536" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">FastAPI Response</text>
+    <text x="936" y="559" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#D4E8D0">Structured Output</text>
+  </g>
+
+  <!-- Row 2 Arrows (strictly left -> right) -->
+  <line x1="462" y1="521" x2="516" y2="521" stroke="#49372D" stroke-width="2.4" marker-end="url(#arrowHead)"/>
+  <line x1="758" y1="521" x2="812" y2="521" stroke="#49372D" stroke-width="2.4" marker-end="url(#arrowHead)"/>
+
+  <!-- Clean footer legend -->
+  <g transform="translate(80, 650)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#49372D">
+    <line x1="0" y1="0" x2="36" y2="0" stroke="#49372D" stroke-width="2.4" marker-end="url(#arrowHead)"/>
+    <text x="48" y="4">Unidirectional Detection Pipeline Flow</text>
+    <rect x="330" y="-8" width="16" height="16" rx="4" fill="#F3DDE0" stroke="#B76E79" stroke-width="1.4"/>
+    <text x="355" y="4">NLP &amp; Risk Classification</text>
+    <rect x="556" y="-8" width="16" height="16" rx="4" fill="#D4E8D0" stroke="#344E41" stroke-width="1.4"/>
+    <text x="581" y="4">ML Inference &amp; FastAPI Service</text>
+  </g>
+</svg>
